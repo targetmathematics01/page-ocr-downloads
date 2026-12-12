@@ -4,8 +4,7 @@ Page OCR is a standalone OCR app by **TargetMathematics**. It reads
 Myanmar and English text and mathematical notation in PDFs and images.
 The main OCR mode runs offline. Gemini is available as an optional cloud mode.
 
-[Download Page OCR 1.4.138 beta](https://github.com/targetmathematics01/page-ocr-downloads/releases/tag/v1.4.138) ·
-[Previous release](https://github.com/targetmathematics01/page-ocr-downloads/releases/latest)
+[Download Page OCR 1.4.138 beta](https://github.com/targetmathematics01/page-ocr-downloads/releases/tag/v1.4.138)
 
 ## Choose your platform
 
