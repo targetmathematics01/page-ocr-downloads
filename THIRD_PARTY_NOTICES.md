@@ -32,6 +32,10 @@ software, fonts, and model weights retain their respective license terms.
   [UniMERNet](https://github.com/opendatalab/unimernet) ·
   [ONNX conversion and model card](https://huggingface.co/prototypeguru/math-solution-models) ·
   [License](licenses/LICENSE-UniMERNet-Apache-2.0.txt)
+- **GLM-OCR on macOS** by Z.ai, MIT model weights. Page OCR uses the MLX
+  community 4-bit conversion for local reads of handwritten formulas.
+  [Original model](https://huggingface.co/zai-org/GLM-OCR) ·
+  [MLX conversion](https://huggingface.co/mlx-community/GLM-OCR-4bit)
 
 ## Runtime, rendering and fonts
 
@@ -62,9 +66,22 @@ software, fonts, and model weights retain their respective license terms.
   [OpenCV Python wheels](https://github.com/opencv/opencv-python) ·
   [FFmpeg source](https://ffmpeg.org/download.html) ·
   [Tokenizers](https://github.com/huggingface/tokenizers)
-- **Fonts:** STIX Two, XITS and Noto Sans Myanmar are under the SIL Open Font
-  License. Latin Modern, Latin Modern Math and TeX Gyre Pagella are distributed
+- **Curve sketching:** SymPy and mpmath (BSD 3-Clause) and the
+  ANTLR Python runtime (BSD 3-Clause). The app bundles these libraries
+  for offline mathematical analysis of recognized graph equations.
+  [SymPy](https://github.com/sympy/sympy) ·
+  [mpmath](https://github.com/mpmath/mpmath) ·
+  [ANTLR](https://github.com/antlr/antlr4)
+- **Fonts:** STIX Two, XITS, Noto Sans Myanmar, Noto Serif Myanmar, Padauk,
+  Padauk Book, and TharLon are under the SIL Open Font License.
+  [Noto Myanmar](https://github.com/notofonts/myanmar) ·
+  [Padauk and Padauk Book](https://software.sil.org/padauk/) ·
+  [TharLon](https://code.google.com/archive/p/tharlon-font/)
+  Latin Modern, Latin Modern Math and TeX Gyre Pagella are distributed
   under the terms provided with those fonts, including the GUST Font License.
+- **Pyidaungsu 2.5.3:** Copyright MCF. Distributed under the SIL Open Font License 1.1.
+  [Source](https://github.com/mcfnlp/Pyidaungsu/tree/master/Pyidaungsu2.5.3/Release) ·
+  [License](macos/resources/MyanmarFonts/Pyidaungsu-OFL.txt)
   Copies of the terms accompany the font files in each package.
   [STIX Two](https://github.com/stipub/stixfonts) ·
   [XITS](https://github.com/aliftype/xits) ·

@@ -4,13 +4,14 @@ Page OCR is a standalone OCR app by **TargetMathematics**. It reads
 Myanmar and English text and mathematical notation in PDFs and images.
 The main OCR mode runs offline. Gemini is available as an optional cloud mode.
 
-[Download the latest release](https://github.com/targetmathematics01/page-ocr-downloads/releases/latest)
+[Download Page OCR 1.4.138 beta](https://github.com/targetmathematics01/page-ocr-downloads/releases/tag/v1.4.138) ·
+[Previous release](https://github.com/targetmathematics01/page-ocr-downloads/releases/latest)
 
 ## Choose your platform
 
-- **macOS, Apple Silicon** — Download the `macOS-arm64.zip` file, unzip it,
-  and open `Page OCR.app`. The build targets macOS 15 or later and is
-  ad-hoc signed.
+- **macOS 15 or later, Apple Silicon.** Download both Mac ZIP parts and
+  follow the Terminal command in the beta release notes. Open the rebuilt
+  ZIP and launch `Page OCR.app`. The app is ad-hoc signed.
 - **Windows 10 or 11, 64-bit Intel/AMD** — Download the `Windows-x64.zip`
   file, choose **Extract All**, and open `Page OCR.exe` inside the extracted
   folder. Keep the folder together. The executable is unsigned.
